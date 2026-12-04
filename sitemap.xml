@@ -1,27 +1,87 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://berkaycelik.net/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://berkaycelik.net/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berkaycelik.net/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berkaycelik.net/"/>
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://berkaycelik.net/uygulamalar.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://berkaycelik.net/uygulamalar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berkaycelik.net/uygulamalar.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berkaycelik.net/uygulamalar.html"/>
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://berkaycelik.net/gunluk.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://berkaycelik.net/gunluk.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berkaycelik.net/gunluk.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berkaycelik.net/gunluk.html"/>
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://berkaycelik.net/hakkimda.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://berkaycelik.net/hakkimda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berkaycelik.net/hakkimda.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berkaycelik.net/hakkimda.html"/>
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://berkaycelik.net/kosullar.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://berkaycelik.net/kosullar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berkaycelik.net/kosullar.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berkaycelik.net/kosullar.html"/>
     <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://berkaycelik.net/iletisim.html</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://berkaycelik.net/iletisim.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berkaycelik.net/iletisim.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berkaycelik.net/iletisim.html"/>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://berkaycelik.net/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://berkaycelik.net/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berkaycelik.net/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berkaycelik.net/"/>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://berkaycelik.net/uygulamalar.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://berkaycelik.net/uygulamalar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berkaycelik.net/uygulamalar.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berkaycelik.net/uygulamalar.html"/>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://berkaycelik.net/gunluk.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://berkaycelik.net/gunluk.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berkaycelik.net/gunluk.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berkaycelik.net/gunluk.html"/>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://berkaycelik.net/hakkimda.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://berkaycelik.net/hakkimda.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berkaycelik.net/hakkimda.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berkaycelik.net/hakkimda.html"/>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://berkaycelik.net/kosullar.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://berkaycelik.net/kosullar.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berkaycelik.net/kosullar.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berkaycelik.net/kosullar.html"/>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://berkaycelik.net/iletisim.html?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://berkaycelik.net/iletisim.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://berkaycelik.net/iletisim.html?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://berkaycelik.net/iletisim.html"/>
     <lastmod>2026-12-04</lastmod>
   </url>
 </urlset>

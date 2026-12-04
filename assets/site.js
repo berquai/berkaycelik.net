@@ -9,6 +9,21 @@ function setLang(l){
   if(t) t.classList.toggle('on', l==='tr');
   if(e) e.classList.toggle('on', l==='en');
   try{ localStorage.setItem('lang', l); }catch(err){}
+  // Başlık, açıklama ve kanonik adres seçili dile göre
+  var t0=document.querySelector('title'), d0=document.querySelector('meta[name="description"]'), c0=document.querySelector('link[rel="canonical"]');
+  [[t0,'textContent'],[d0,'content']].forEach(function(p){
+    var el=p[0]; if(!el || !el.getAttribute('data-en')) return;
+    if(!el.hasAttribute('data-tr')) el.setAttribute('data-tr', p[1]==='content' ? el.content : el.textContent);
+    var v=el.getAttribute(l==='en'?'data-en':'data-tr');
+    if(p[1]==='content') el.content=v; else document.title=v;
+  });
+  if(c0){ c0.href=c0.href.split('?')[0]+(l==='en'?'?lang=en':''); }
+  // Adres çubuğu paylaşılabilir kalsın
+  try{
+    var u=new URL(location.href);
+    if(l==='en') u.searchParams.set('lang','en'); else u.searchParams.delete('lang');
+    if(u.href!==location.href) history.replaceState(null,'',u.href);
+  }catch(err){}
 }
 
 function copyMail(){
@@ -145,7 +160,9 @@ function copyMail(){
 
 // Dil tercihi
 try{
+  var q = new URLSearchParams(location.search).get('lang');
   var saved = localStorage.getItem('lang');
-  if(saved){ setLang(saved); }
+  if(q==='en' || q==='tr'){ setLang(q); }
+  else if(saved){ setLang(saved); }
   else if((navigator.language||'').slice(0,2)!=='tr'){ setLang('en'); }
 }catch(e){}
