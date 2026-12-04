@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>berkaycelik.net · Uygulamalar</title>
-<meta name="description" content="AnadilimGibi, TakeCar-e, Göz Konforu, Metin Dinleyici ve Tez Denetçi: ücretsiz, reklamsız ve açık kaynaklı uygulamalar.">
+<title>berkaycelik.net · İhtiyaçtan doğan uygulamalar</title>
+<meta name="description" content="Ücretsiz, reklamsız ve açık kaynaklı uygulamalar: AnadilimGibi, TakeCar-e, Göz Konforu, Metin Dinleyici ve Tez Denetçi.">
 <link rel="canonical" href="https://berkaycelik.net/">
 <meta name="theme-color" content="#142235">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="berkaycelik.net">
 <meta property="og:url" content="https://berkaycelik.net/">
-<meta property="og:title" content="berkaycelik.net · Uygulamalar">
+<meta property="og:title" content="berkaycelik.net · İhtiyaçtan doğan uygulamalar">
 <meta property="og:description" content="Ücretsiz, reklamsız ve açık kaynaklı uygulamalar: AnadilimGibi, TakeCar-e, Göz Konforu, Metin Dinleyici ve Tez Denetçi.">
 <meta property="og:image" content="https://berkaycelik.net/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -22,7 +22,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/site.css?v=2026120402">
+<script>
+  // Eski tek sayfalık sürümün bağlantıları (#iletisim gibi) yeni sayfalara gider
+  (function(){ var m={'#uygulamalar':'uygulamalar.html','#gunluk':'gunluk.html','#hakkimda':'hakkimda.html','#bilgi':'kosullar.html','#iletisim':'iletisim.html'};
+    if(m[location.hash]) location.replace(m[location.hash]); })();
+</script>
 </head>
 <body>
 
@@ -34,58 +39,63 @@
         <span class="word">berkaycelik<span>.net</span></span>
       </a>
       <div class="navlinks">
-        <a href="#uygulamalar"><span data-tr>Uygulamalar</span><span data-en>Apps</span></a>
-        <a href="#hakkimda"><span data-tr>Hakkımda</span><span data-en>About</span></a>
-        <a href="#bilgi"><span data-tr>Kullanım ve gizlilik</span><span data-en>Use and privacy</span></a>
-        <a href="#iletisim"><span data-tr>İletişim</span><span data-en>Contact</span></a>
-        <div class="lang" role="group" aria-label="Dil / Language">
-          <button id="btn-tr" class="on" onclick="setLang('tr')">TR</button>
-          <button id="btn-en" onclick="setLang('en')">EN</button>
-        </div>
+        <a href="uygulamalar.html"><span data-tr>Uygulamalar</span><span data-en>Apps</span></a>
+        <a href="gunluk.html"><span data-tr>Günlük</span><span data-en>Log</span></a>
+        <a href="hakkimda.html"><span data-tr>Hakkımda</span><span data-en>About</span></a>
+        <a href="kosullar.html"><span data-tr>Kullanım ve gizlilik</span><span data-en>Use and privacy</span></a>
+        <a href="iletisim.html"><span data-tr>İletişim</span><span data-en>Contact</span></a>
+      </div>
+      <div class="lang" role="group" aria-label="Dil / Language">
+        <button id="btn-tr" class="on" onclick="setLang('tr')">TR</button>
+        <button id="btn-en" onclick="setLang('en')">EN</button>
       </div>
     </nav>
 
-    <div class="hero">
+    <div class="hero overlap home">
       <span class="kicker"><span data-tr>Ücretsiz · Reklamsız · Açık kaynak</span><span data-en>Free · Ad-free · Open source</span></span>
       <h1><span data-tr>İhtiyaçtan doğan uygulamalar</span><span data-en>Apps born of real needs</span></h1>
       <p>
         <span data-tr>Akademik çalışmalarımı, iş hayatımı ve günlük yaşantımı kolaylaştırmak için geliştirdiğim uygulamaları herkesin kullanımına sunuyorum. Hepsi ücretsiz ve reklamsızdır, kullanım sınırı yoktur; kaynak kodları da herkesin incelemesine açıktır.</span>
         <span data-en>Apps I built to make my academic work, my job and everyday life easier, now open for everyone to use. All of them are free and ad-free with no usage limits, and their source code is open for anyone to examine.</span>
       </p>
+      <div class="hero-btns">
+        <a class="btn amber" href="uygulamalar.html"><span data-tr>Uygulamaları incele</span><span data-en>Explore the apps</span></a>
+        <a class="btn line" href="hakkimda.html"><span data-tr>Hikâyesi</span><span data-en>The story</span></a>
+      </div>
     </div>
   </div>
 </header>
 
 <main class="wrap">
 
-  <!-- Öne çıkan: AnadilimGibi -->
-  <article class="featured">
-    <img class="appicon" src="assets/anadilimgibi.png" alt="AnadilimGibi simgesi">
-    <div>
-      <span class="badge"><span data-tr>Web uygulaması</span><span data-en>Web application</span></span>
-      <h2>AnadilimGibi</h2>
-      <p>
-        <span data-tr>AnadilimGibi, İngilizce kelime bilgisini geliştirmek isteyenler için hazırlanmış bir çalışma uygulamasıdır. Kelimeler aralıklı tekrar yöntemiyle çalışılır: iyi bilinen bir kelime daha seyrek, zorlanılan bir kelime daha sık karşınıza çıkar. Her kelime için anlam, telaffuz ve örnek cümle verilir.</span>
-        <span data-en>AnadilimGibi is a study application for those who wish to build their English vocabulary. Words are practised by spaced repetition: a word you know well comes back less often, one you struggle with comes back sooner. Each word is given with its meaning, pronunciation and an example sentence.</span>
-      </p>
-      <p>
-        <span data-tr>Çalışmayı desteklemek üzere yazdırılabilir bulmacalar ve kelime oyunları da bulunmaktadır. Kelime listesi kendi çalışmalarım sırasında derlenmiştir; kapsamlı bir sözlük değildir, en yaygın anlamlar esas alınmıştır.</span>
-        <span data-en>Printable puzzles and word games are included to support practice. The word list was compiled during my own studies; it is not a comprehensive dictionary and focuses on the most common meanings.</span>
-      </p>
-      <button type="button" class="shot" data-shots="assets/shots/anadilimgibi-1.webp|assets/shots/anadilimgibi-2.webp" aria-label="AnadilimGibi ana ekranı: ekran görüntülerini aç"><img src="assets/shots/anadilimgibi-thumb.webp" alt="AnadilimGibi ana ekranı" loading="lazy" decoding="async"><span class="shot-n"><span data-tr>2 görüntü</span><span data-en>2 images</span></span></button>
-      <dl class="specs">
-        <div><dt>Platform</dt><dd><span data-tr>Tarayıcı (telefon, tablet, bilgisayar)</span><span data-en>Browser (phone, tablet, computer)</span></dd></div>
-        <div><dt><span data-tr>Kurulum</span><span data-en>Setup</span></dt><dd><span data-tr>Gerekmez</span><span data-en>None required</span></dd></div>
-        <div><dt><span data-tr>Eşitleme</span><span data-en>Sync</span></dt><dd><span data-tr>İsteğe bağlı, kendi Google Drive hesabınız üzerinden</span><span data-en>Optional, through your own Google Drive</span></dd></div>
-      </dl>
-        <div class="ver" data-repo="justlikemynative" data-kind="repo"><span class="v"><span data-tr>Son güncelleme</span><span data-en>Last updated</span></span><span class="d"><span data-tr>4 Aralık 2026</span><span data-en>4 December 2026</span></span></div>
-    </div>
-    <div class="btns">
-      <a class="btn amber" href="https://anadilimgibi.com"><span data-tr>Uygulamayı aç</span><span data-en>Open the app</span></a>
-      <a class="btn ghost" href="https://anadilimgibi.com/gizlilik.html"><span data-tr>Gizlilik politikası</span><span data-en>Privacy policy</span></a>
-      <p class="sublinks"><a href="https://github.com/berquai/justlikemynative"><span data-tr>Kaynak kod</span><span data-en>Source code</span></a><a href="https://github.com/berquai/justlikemynative/issues/new"><span data-tr>Hata bildir / öneride bulun</span><span data-en>Report a bug / suggest a feature</span></a></p>
-    </div>
-  </article>
+  <!-- Uygulamalara kısa bakış -->
+  <div class="tiles">
+      <a class="tile" href="uygulamalar.html#anadilimgibi">
+        <img class="appicon" src="assets/anadilimgibi.png" alt="">
+        <span class="tile-t"><b>AnadilimGibi</b><i>Web</i></span>
+        <span class="tile-d"><span data-tr>Aralıklı tekrarla İngilizce kelime çalışması</span><span data-en>English vocabulary with spaced repetition</span></span>
+      </a>
+      <a class="tile" href="uygulamalar.html#takecare">
+        <img class="appicon" src="assets/takecare.png" alt="">
+        <span class="tile-t"><b>TakeCar-e</b><i>Web</i></span>
+        <span class="tile-d"><span data-tr>Önemli her tarih için hatırlatıcı</span><span data-en>Reminders for every date that matters</span></span>
+      </a>
+      <a class="tile" href="uygulamalar.html#goz-konforu">
+        <img class="appicon" src="assets/goz-konforu.png" alt="">
+        <span class="tile-t"><b>Göz Konforu</b><i>Windows</i></span>
+        <span class="tile-d"><span data-tr>Parlaklık, renk filtresi ve göz molası</span><span data-en>Dimming, colour filters and eye breaks</span></span>
+      </a>
+      <a class="tile" href="uygulamalar.html#metin-dinleyici">
+        <img class="appicon" src="assets/metin-dinleyici.png" alt="">
+        <span class="tile-t"><b>Metin Dinleyici</b><i>Windows</i></span>
+        <span class="tile-d"><span data-tr>Belgeleri cümle cümle sesli okur</span><span data-en>Reads documents aloud, sentence by sentence</span></span>
+      </a>
+      <a class="tile" href="uygulamalar.html#tez-denetci">
+        <img class="appicon" src="assets/tez-denetci.png" alt="">
+        <span class="tile-t"><b>Tez Denetçi</b><i>Windows</i></span>
+        <span class="tile-d"><span data-tr>Tezlerde dipnot ve kaynakça denetimi</span><span data-en>Footnote and bibliography checks for theses</span></span>
+      </a>
+  </div>
 
   <!-- İlkeler -->
   <div class="pillars">
@@ -111,211 +121,42 @@
     </div>
   </div>
 
-  <!-- Diğer uygulamalar -->
-  <section id="uygulamalar">
+  <!-- Son güncellemeler -->
+  <section class="home-log">
     <div class="sec-head">
-      <h2><span data-tr>Diğer Uygulamalar</span><span data-en>Other Applications</span></h2>
-      <p><span data-tr>Bir web uygulaması ve üç Windows programı</span><span data-en>One web application and three Windows programs</span></p>
+      <h2><span data-tr>Son güncellemeler</span><span data-en>Latest updates</span></h2>
+      <p><span data-tr>Windows programlarının en son yayımlanan sürümleri</span><span data-en>The most recent releases of the Windows programs</span></p>
     </div>
-
-    <div class="apps">
-
-      <article class="app">
-        <div class="app-top">
-          <img class="appicon" src="assets/takecare.png" alt="">
-          <div><h3>TakeCar-e</h3><div class="plat"><i>Web</i></div></div>
-        </div>
-        <button type="button" class="shot" data-shots="assets/shots/takecare-1.webp|assets/shots/takecare-2.webp" aria-label="TakeCar-e hatırlatıcı panosu: ekran görüntülerini aç"><img src="assets/shots/takecare-thumb.webp" alt="TakeCar-e hatırlatıcı panosu" loading="lazy" decoding="async"><span class="shot-n"><span data-tr>2 görüntü</span><span data-en>2 images</span></span></button>
-        <div class="desc">
-          <p><span data-tr>Hatırlanması gereken tarihleri tek bir yerde toplayan bir hatırlatıcı uygulamasıdır. Doğum günü, yıldönümü, davet ve etkinlik, ödeme ve abonelik, sağlık randevusu ya da aklınıza gelen başka herhangi bir konu kaydedilebilir. Her kayıt için kalan süre geri sayımla gösterilir; her yıl ya da her ay tekrar edenler kendiliğinden yenilenir ve istenirse Google Takvim'e eklenir.</span><span data-en>A reminder app that keeps every date worth remembering in one place. Birthdays, anniversaries, invitations and events, payments and subscriptions, medical appointments or anything else you need to keep in mind can be recorded. A countdown shows the time left for each; yearly or monthly items renew themselves, and any of them can be added to Google Calendar.</span></p>
-          <p><span data-tr>Uygulama ilk olarak araçla ilgili yükümlülükleri izlemek için yapılmıştı; bu özellik hâlâ yerinde duruyor. Muayene, sigorta, kasko, vergi, bakım, lastik ve akü tarihleri takip edilebilir, kilometreye göre bir sonraki bakım tahmin edilir ve araç giderleri raporlanabilir.</span><span data-en>The app began as a way to track vehicle obligations, and that feature is still there: inspection, insurance, vehicle tax, servicing, tyre and battery dates can be followed, the next service is estimated from the mileage, and vehicle expenses can be reported.</span></p>
-        </div>
-        <dl class="specs">
-          <div><dt>Platform</dt><dd><span data-tr>Tarayıcı (telefon ve bilgisayar)</span><span data-en>Browser (phone and computer)</span></dd></div>
-          <div><dt><span data-tr>Kurulum</span><span data-en>Setup</span></dt><dd><span data-tr>Gerekmez; ana ekrana eklenebilir</span><span data-en>None; can be added to the home screen</span></dd></div>
-          <div><dt><span data-tr>İnternet</span><span data-en>Internet</span></dt><dd><span data-tr>Yalnızca eşitleme için gerekir</span><span data-en>Needed only for sync</span></dd></div>
-        </dl>
-        <div class="ver" data-repo="take-care" data-kind="repo"><span class="v"><span data-tr>Son güncelleme</span><span data-en>Last updated</span></span><span class="d"><span data-tr>3 Aralık 2026</span><span data-en>3 December 2026</span></span></div>
-        <div class="btns">
-          <a class="btn primary" href="https://berquai.github.io/take-care/"><span data-tr>Uygulamayı aç</span><span data-en>Open the app</span></a>
-          <a class="btn ghost" href="https://berquai.github.io/take-care/gizlilik.html"><span data-tr>Gizlilik</span><span data-en>Privacy</span></a>
-        </div>
-        <p class="sublinks"><a href="https://github.com/berquai/take-care"><span data-tr>Kaynak kod</span><span data-en>Source code</span></a><a href="https://github.com/berquai/take-care/issues/new"><span data-tr>Hata bildir / öneride bulun</span><span data-en>Report a bug / suggest a feature</span></a></p>
-      </article>
-
-      <article class="app">
-        <div class="app-top">
-          <img class="appicon" src="assets/goz-konforu.png" alt="">
-          <div><h3>Göz Konforu</h3><div class="plat"><i>Windows</i></div></div>
-        </div>
-        <button type="button" class="shot" data-shots="assets/shots/goz-konforu-1.webp" aria-label="Göz Konforu menüsü: ekran görüntülerini aç"><img src="assets/shots/goz-konforu-thumb.webp" alt="Göz Konforu menüsü" loading="lazy" decoding="async"><span class="shot-n"><span data-tr>Büyüt</span><span data-en>Enlarge</span></span></button>
-        <div class="desc">
-          <p><span data-tr>Ekran karşısında uzun süre çalışanlar için hazırlanmış küçük bir araçtır. Görev çubuğunda saatin yanında durur; menüsünden ekran parlaklığı beş kademede azaltılabilir, ekrana kâğıt, sepya, koyu mod ve gri ton gibi renk filtreleri uygulanabilir. İsteğe bağlı olarak yirmi dakikada bir, yirmi saniyelik göz molasını hatırlatır.</span><span data-en>A small tool for people who spend long hours at a screen. It sits next to the clock on the taskbar; from its menu the screen brightness can be lowered in five steps and colour filters such as paper, sepia, dark mode and greyscale can be applied. Optionally, it reminds you every twenty minutes to take a twenty-second eye break.</span></p>
-          <p><span data-tr>Windows ile birlikte açılır ve son ayarları hatırlar. Parlaklık yazılım yoluyla düşürülür; monitörün arka ışığı değişmez.</span><span data-en>It starts with Windows and remembers its last settings. Brightness is reduced in software; the monitor's backlight is not changed.</span></p>
-        </div>
-        <dl class="specs">
-          <div><dt>Platform</dt><dd>Windows 8, 10, 11 (64 bit)</dd></div>
-          <div><dt><span data-tr>Kurulum</span><span data-en>Setup</span></dt><dd><span data-tr>Gerekmez; tek dosyadan çalışır</span><span data-en>None; runs from a single file</span></dd></div>
-          <div><dt><span data-tr>İnternet</span><span data-en>Internet</span></dt><dd><span data-tr>Kullanılmaz</span><span data-en>Not used</span></dd></div>
-        </dl>
-        <div class="ver" data-repo="goz-konforu" data-kind="release"><span class="v"><span data-tr>Sürüm</span><span data-en>Version</span> 1.3.1</span><span class="d"><span data-tr>4 Aralık 2026</span><span data-en>4 December 2026</span></span></div>
-        <div class="btns">
-          <a class="btn primary" href="https://github.com/berquai/goz-konforu/releases/latest"><span data-tr>İndir</span><span data-en>Download</span></a>
-          <a class="btn ghost" href="https://github.com/berquai/goz-konforu"><span data-tr>Kaynak kod</span><span data-en>Source code</span></a>
-        </div>
-        <p class="sublinks"><a href="https://github.com/berquai/goz-konforu/releases"><span data-tr>Sürüm geçmişi</span><span data-en>Release history</span></a><a href="https://github.com/berquai/goz-konforu/issues/new"><span data-tr>Hata bildir / öneride bulun</span><span data-en>Report a bug / suggest a feature</span></a></p>
-      </article>
-
-      <article class="app">
-        <div class="app-top">
-          <img class="appicon" src="assets/metin-dinleyici.png" alt="">
-          <div><h3>Metin Dinleyici</h3><div class="plat"><i>Windows</i></div></div>
-        </div>
-        <button type="button" class="shot" data-shots="assets/shots/metin-dinleyici-1.webp|assets/shots/metin-dinleyici-2.webp" aria-label="Metin Dinleyici okuma ekranı: ekran görüntülerini aç"><img src="assets/shots/metin-dinleyici-thumb.webp" alt="Metin Dinleyici okuma ekranı" loading="lazy" decoding="async"><span class="shot-n"><span data-tr>2 görüntü</span><span data-en>2 images</span></span></button>
-        <div class="desc">
-          <p><span data-tr>PDF, EPUB, Word ve düz metin dosyalarını sesli okuyan bir programdır. Metin cümle cümle okunur ve okunan cümle ekranda işaretlenir; ses ve okuma hızı ayarlanabilir. Metin yerine görüntüden oluşan taranmış sayfalar, Türkçe ve İngilizce karakter tanıma (OCR) ile okunabilir hâle getirilir.</span><span data-en>A program that reads PDF, EPUB, Word and plain-text files aloud. Text is read sentence by sentence, with the current sentence highlighted on screen; voice and reading speed can be adjusted. Scanned pages, which consist of images rather than text, are made readable with Turkish and English character recognition (OCR).</span></p>
-          <p><span data-tr>Program her belgede kalınan yeri hatırlar. Belgeler bir kütüphanede düzenlenebilir, seçilen bölümler alıntı ve not olarak saklanabilir.</span><span data-en>The program remembers where you left off in each document. Documents can be organised in a library, and selected passages kept as quotes and notes.</span></p>
-        </div>
-        <dl class="specs">
-          <div><dt>Platform</dt><dd><span data-tr>Windows (Windows 11 üzerinde denenmiştir)</span><span data-en>Windows (tested on Windows 11)</span></dd></div>
-          <div><dt><span data-tr>Kurulum</span><span data-en>Setup</span></dt><dd><span data-tr>Kurulum dosyası ya da taşınabilir sürüm</span><span data-en>Installer or portable version</span></dd></div>
-          <div><dt><span data-tr>İnternet</span><span data-en>Internet</span></dt><dd><span data-tr>Yalnızca çevrimiçi sesler için gerekir</span><span data-en>Needed only for online voices</span></dd></div>
-        </dl>
-        <div class="ver" data-repo="metin-dinleyici" data-kind="release"><span class="v"><span data-tr>Sürüm</span><span data-en>Version</span> 4.7.7</span><span class="d"><span data-tr>24 Kasım 2026</span><span data-en>24 November 2026</span></span></div>
-        <div class="btns">
-          <a class="btn primary" href="https://github.com/berquai/metin-dinleyici/releases/latest"><span data-tr>İndir</span><span data-en>Download</span></a>
-          <a class="btn ghost" href="https://github.com/berquai/metin-dinleyici"><span data-tr>Kaynak kod</span><span data-en>Source code</span></a>
-        </div>
-        <p class="sublinks"><a href="https://github.com/berquai/metin-dinleyici/releases"><span data-tr>Sürüm geçmişi</span><span data-en>Release history</span></a><a href="https://github.com/berquai/metin-dinleyici/issues/new"><span data-tr>Hata bildir / öneride bulun</span><span data-en>Report a bug / suggest a feature</span></a></p>
-      </article>
-
-      <article class="app">
-        <div class="app-top">
-          <img class="appicon" src="assets/tez-denetci.png" alt="">
-          <div><h3>Tez Denetçi</h3><div class="plat"><i>Windows</i></div></div>
-        </div>
-        <button type="button" class="shot" data-shots="assets/shots/tez-denetci-1.webp" aria-label="Tez Denetçi bulgular ekranı: ekran görüntülerini aç"><img src="assets/shots/tez-denetci-thumb.webp" alt="Tez Denetçi bulgular ekranı" loading="lazy" decoding="async"><span class="shot-n"><span data-tr>Büyüt</span><span data-en>Enlarge</span></span></button>
-        <div class="desc">
-          <p><span data-tr>Lisansüstü tezlerde dipnot ve kaynakça düzenini denetlemek için geliştirilmiştir. Word belgesindeki dipnotları okur; bir kaynağa ilk atıfta tam, sonraki atıflarda kısa künye kullanılıp kullanılmadığını, italik ve büyük harf kurallarını, sayfa aralıklarını ve tırnak işaretlerini kontrol eder. Excel'de tutulan kaynak listesiyle tezdeki atıfları eşleştirir.</span><span data-en>Developed to check the footnotes and bibliography of graduate theses. It reads the footnotes in a Word document and checks whether the first citation of a source gives the full reference and later ones the short form, along with italics, capitalisation, page ranges and quotation marks. It matches the citations against a source list kept in Excel.</span></p>
-          <p><span data-tr>Denetim kuralları belirli bir atıf biçimine göre hazırlanmıştır; farklı biçim kullanan tezlerde bazı uyarılar geçerli olmayabilir. Program belgeleri yalnızca okur, hiçbir dosyayı değiştirmez.</span><span data-en>The rules follow a particular citation style, so some warnings may not apply to theses using another style. The program only reads documents and never alters any file.</span></p>
-        </div>
-        <dl class="specs">
-          <div><dt>Platform</dt><dd><span data-tr>Windows (Windows 11 üzerinde denenmiştir)</span><span data-en>Windows (tested on Windows 11)</span></dd></div>
-          <div><dt><span data-tr>Kurulum</span><span data-en>Setup</span></dt><dd><span data-tr>Kurulum dosyası ya da taşınabilir sürüm</span><span data-en>Installer or portable version</span></dd></div>
-          <div><dt><span data-tr>İnternet</span><span data-en>Internet</span></dt><dd><span data-tr>Kullanılmaz</span><span data-en>Not used</span></dd></div>
-        </dl>
-        <div class="ver" data-repo="tez-denetci" data-kind="release"><span class="v"><span data-tr>Sürüm</span><span data-en>Version</span> 1.5.0</span><span class="d"><span data-tr>4 Aralık 2026</span><span data-en>4 December 2026</span></span></div>
-        <div class="btns">
-          <a class="btn primary" href="https://github.com/berquai/tez-denetci/releases/latest"><span data-tr>İndir</span><span data-en>Download</span></a>
-          <a class="btn ghost" href="https://github.com/berquai/tez-denetci"><span data-tr>Kaynak kod</span><span data-en>Source code</span></a>
-        </div>
-        <p class="sublinks"><a href="https://github.com/berquai/tez-denetci/releases"><span data-tr>Sürüm geçmişi</span><span data-en>Release history</span></a><a href="https://github.com/berquai/tez-denetci/issues/new"><span data-tr>Hata bildir / öneride bulun</span><span data-en>Report a bug / suggest a feature</span></a></p>
-      </article>
-
+    <div class="log-wrap">
+      <ol class="log" id="log-mini">
+        <li class="log-item"><time datetime="2026-12-04"><span data-tr>4 Aralık 2026</span><span data-en>4 December 2026</span></time><div><h3><a href="https://github.com/berquai/tez-denetci/releases/tag/v1.5.0">Tez Denetçi 1.5.0</a></h3><ul><li>Kaynakçada göster (Ctrl+Shift+K)</li><li>Excel&#x27;de göster (Ctrl+Shift+E)</li><li>Köprü denetimi</li><li class="log-plus"><span data-tr>ve 4 yenilik daha</span><span data-en>and 4 more</span></li></ul></div></li>
+        <li class="log-item"><time datetime="2026-12-04"><span data-tr>4 Aralık 2026</span><span data-en>4 December 2026</span></time><div><h3><a href="https://github.com/berquai/goz-konforu/releases/tag/v1.3.1">Göz Konforu 1.3.1</a></h3><ul><li>Göz molası bitince (20 saniye sonra) kısa ve yumuşak bir bip sesi çalar.</li></ul></div></li>
+        <li class="log-item"><time datetime="2026-12-04"><span data-tr>4 Aralık 2026</span><span data-en>4 December 2026</span></time><div><h3><a href="https://github.com/berquai/goz-konforu/releases/tag/v1.2">Göz Konforu 1.2</a></h3></div></li>
+      </ol>
+      <p class="more"><a href="gunluk.html"><span data-tr>Geliştirme günlüğünün tamamı</span><span data-en>The full development log</span></a></p>
     </div>
   </section>
 
-  <!-- Hakkımda -->
-  <section id="hakkimda">
-    <div class="sec-head">
-      <h2><span data-tr>Hakkımda</span><span data-en>About</span></h2>
-      <p><span data-tr>Bu uygulamaların arkasındaki hikâye</span><span data-en>The story behind these apps</span></p>
-    </div>
-    <div class="about">
-      <div class="about-main">
-        <p class="about-hi"><span data-tr>Merhaba, ben Berkay Çelik.</span><span data-en>Hello, I'm Berkay Çelik.</span></p>
-        <p><span data-tr>Bu sayfadaki uygulamaların tamamı kendi ihtiyaçlarımdan doğdu. Akademik çalışmalarımda, iş hayatımda veya günlük yaşantımda bir araca ihtiyaç duyduğumda önce mevcut seçeneklere baktım. Aradığım özellikleri bir arada bulamayınca kendi çözümümü geliştirmeye karar verdim. Bugün de hazırladığım uygulamaların tamamını bizzat kullanıyorum.</span><span data-en>Every app on this page grew out of a need of my own. Whenever I needed a tool for my academic work, my job or everyday life, I first looked at what was already out there. When I couldn't find the features I wanted in one place, I decided to build my own solution. I still use every one of these apps myself.</span></p>
-        <p><span data-tr>Zamanla bu araçların başkalarının da işine yarayabileceğini düşündüm ve onları ücretsiz, reklamsız ve kullanım kısıtlaması olmadan sunmak istedim. Böylece kişisel ihtiyaçlarım için başlayan çalışmalarım, herkesin yararlanabileceği projelere dönüştü.</span><span data-en>Over time I realised these tools could be useful to others as well, and I wanted to offer them free of charge, without ads and without usage limits. That is how work that began for my own needs turned into projects anyone can benefit from.</span></p>
-        <p class="about-cta"><span data-tr>Bir hata fark ederseniz, geliştirilmesini istediğiniz bir özellik varsa ya da yalnızca görüşlerinizi paylaşmak isterseniz <a href="#iletisim">bana yazabilirsiniz</a>. Geri bildirimleriniz benim için değerli.</span><span data-en>If you notice a bug, would like a feature to be added or simply want to share your thoughts, <a href="#iletisim">please write to me</a>. Your feedback means a lot to me.</span></p>
-      </div>
-      <div class="about-qa">
-        <div class="qa">
-          <h3><span data-tr>Neden ücretsiz ve reklamsız?</span><span data-en>Why free and ad-free?</span></h3>
-          <p><span data-tr>Çünkü her şey para değil. Ben hâlâ öğreniyorum.</span><span data-en>Because not everything is about money. I'm still learning.</span></p>
-        </div>
-        <div class="qa">
-          <h3><span data-tr>Neden açık kaynak?</span><span data-en>Why open source?</span></h3>
-          <p><span data-tr>Çünkü en iyi bildiğim yol bu. Söylediğim gibi, hâlâ öğreniyorum.</span><span data-en>Because it's the way I know best. As I said, I'm still learning.</span></p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Kullanım ve gizlilik -->
-  <section id="bilgi">
-    <div class="sec-head">
-      <h2><span data-tr>Kullanım ve Gizlilik</span><span data-en>Use and Privacy</span></h2>
-      <p><span data-tr>Uygulamaları kullanmadan önce aşağıdaki hususların bilinmesinde yarar vardır.</span><span data-en>Please note the following before using the applications.</span></p>
-    </div>
-    <div class="terms">
-      <div class="term">
-        <h3><span data-tr>Garanti ve sorumluluk</span><span data-en>Warranty and liability</span></h3>
-        <p><span data-tr>Uygulamalar özenle hazırlanmış olmakla birlikte hatasız çalışacakları garanti edilmez; olduğu gibi sunulur. Kullanımlarından doğabilecek veri kaybı ya da başka zararlardan geliştirici sorumlu tutulamaz.</span><span data-en>Although prepared with care, the applications are not guaranteed to be free of errors and are provided as is. The developer cannot be held liable for data loss or any other damage arising from their use.</span></p>
-      </div>
-      <div class="term">
-        <h3><span data-tr>Verilerin saklanması</span><span data-en>Data storage</span></h3>
-        <p><span data-tr>Kullanıcı verileri cihazda ya da kullanıcının kendi Google Drive hesabında tutulur. Tarayıcı verilerinin silinmesi bu kayıtları da siler; düzenli yedek alınması önerilir. Yedekleme kullanıcının sorumluluğundadır.</span><span data-en>User data is kept on the device or in the user's own Google Drive. Clearing browser data also deletes these records, so regular backups are recommended. Backups are the user's responsibility.</span></p>
-      </div>
-      <div class="term">
-        <h3><span data-tr>Kişisel veriler</span><span data-en>Personal data</span></h3>
-        <p><span data-tr>Uygulamaların geliştiriciye ait bir sunucusu yoktur. Uygulamalara girdiğiniz bilgiler cihazınızda ya da kendi Google Drive hesabınızda kalır; geliştiriciye gönderilmez, satılmaz ve paylaşılmaz. İki durum bunun dışındadır: Metin Dinleyici'de çevrimiçi sesler seçilirse okunan metin, seslendirilmek üzere Microsoft'un hizmetine gönderilir. Bu sayfadaki iletişim formuyla gönderdiğiniz ad, e-posta adresi ve mesaj ise yalnızca size yanıt vermek için kullanılır.</span><span data-en>The applications have no servers run by the developer. What you enter in them stays on your device or in your own Google Drive; it is never sent to the developer, sold or shared. There are two exceptions: if online voices are chosen in Metin Dinleyici, the text being read is sent to Microsoft's speech service to be voiced; and the name, e-mail address and message you send through the contact form on this page are used only to reply to you.</span></p>
-      </div>
-      <div class="term">
-        <h3><span data-tr>Değişiklikler</span><span data-en>Changes</span></h3>
-        <p><span data-tr>Uygulamalar önceden duyurulmaksızın güncellenebilir ya da yayından kaldırılabilir. Kaynak kodları GitHub'da açıktır; lisans koşulları her projenin kendi sayfasında belirtilmiştir.</span><span data-en>The applications may be updated or withdrawn without prior notice. Their source code is public on GitHub; licence terms are stated on each project's own page.</span></p>
-      </div>
-    </div>
-    <p class="more"><a href="kosullar.html"><span data-tr>Kullanım koşulları ve gizlilik politikasının tam metni</span><span data-en>Full text of the terms of use and privacy policy</span></a></p>
-  </section>
-
-  <!-- İletişim -->
-  <section id="iletisim">
-    <div class="sec-head">
-      <h2><span data-tr>İletişim</span><span data-en>Contact</span></h2>
-      <p><span data-tr>Soru, öneri ve hata bildirimleri için aşağıdaki formu kullanabilirsiniz.</span><span data-en>Please use the form below for questions, suggestions and bug reports.</span></p>
-    </div>
-    <div class="contact">
-      <div class="contact-info">
-        <h3><span data-tr>Mesajınız nasıl iletilir?</span><span data-en>How is your message delivered?</span></h3>
-        <p><span data-tr>Form doldurulduğunda mesaj doğrudan e-posta olarak iletilir. Yanıt, formda belirttiğiniz adrese gönderilir. Bir hata bildiriyorsanız hangi uygulamada ve hangi adımda karşılaştığınızı yazmanız sorunun çözümünü kolaylaştırır.</span><span data-en>When the form is submitted, your message is delivered directly by e-mail and the reply is sent to the address you provide. If you are reporting a bug, please mention the application and the step at which it occurred; this makes it much easier to resolve.</span></p>
-        <div class="mailwrap">
-        <p><span data-tr>E-posta ile yazmayı tercih ederseniz:</span><span data-en>If you prefer to write by e-mail:</span></p>
-        <div class="mailbox">
-          <span id="mailaddr">info@berkaycelik.net</span>
-          <button type="button" id="copybtn" onclick="copyMail()"><span data-tr>Kopyala</span><span data-en>Copy</span></button>
-        </div>
-        </div>
-      </div>
-      <form class="cform" id="cform" novalidate>
-        <input type="hidden" name="access_key" value="bf912907-e2b8-4231-8b31-36a634662a3e">
-        <input type="hidden" name="subject" value="berkaycelik.net iletişim formu">
-        <input type="hidden" name="from_name" value="berkaycelik.net">
-        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
-        <div class="row2">
-          <label><span class="lbl"><span data-tr>Adınız</span><span data-en>Your name</span></span><input type="text" name="name" required autocomplete="name"></label>
-          <label><span class="lbl"><span data-tr>E-posta adresiniz</span><span data-en>Your e-mail</span></span><input type="email" name="email" required autocomplete="email"></label>
-        </div>
-        <label><span class="lbl"><span data-tr>Konu</span><span data-en>Topic</span></span>
-          <select name="konu">
-            <option value="Genel">Genel / General</option><option>AnadilimGibi</option><option>TakeCar-e</option><option>Göz Konforu</option><option>Metin Dinleyici</option><option>Tez Denetçi</option>
-          </select>
-        </label>
-        <label><span class="lbl"><span data-tr>Mesajınız</span><span data-en>Your message</span></span><textarea name="message" rows="6" required></textarea></label>
-        <button type="submit" class="btn primary" id="sendbtn"><span data-tr>Gönder</span><span data-en>Send</span></button>
-        <p class="fstatus" id="fstatus" role="status"></p>
-      </form>
-    </div>
+  <!-- Yönlendirme kartları -->
+  <section class="home-cards">
+    <a class="hcard" href="hakkimda.html">
+      <h3><span data-tr>Arkasındaki hikâye</span><span data-en>The story behind them</span></h3>
+      <p><span data-tr>Bu uygulamaları neden geliştirdiğimi ve neden ücretsiz sunduğumu anlattım.</span><span data-en>Why I built these apps and why they are free.</span></p>
+      <span class="go"><span data-tr>Hakkımda</span><span data-en>About</span> →</span>
+    </a>
+    <a class="hcard" href="kosullar.html">
+      <h3><span data-tr>Verileriniz sizde kalır</span><span data-en>Your data stays with you</span></h3>
+      <p><span data-tr>Kullanım koşullarının ve gizlilik politikasının kısa özeti ve tam metni.</span><span data-en>A short summary and the full text of the terms and privacy policy.</span></p>
+      <span class="go"><span data-tr>Kullanım ve gizlilik</span><span data-en>Use and privacy</span> →</span>
+    </a>
+    <a class="hcard" href="iletisim.html">
+      <h3><span data-tr>Soru, öneri, hata bildirimi</span><span data-en>Questions, ideas, bug reports</span></h3>
+      <p><span data-tr>Bir sorunla karşılaştıysanız ya da bir fikriniz varsa bana yazabilirsiniz.</span><span data-en>If something went wrong or you have an idea, write to me.</span></p>
+      <span class="go"><span data-tr>İletişim</span><span data-en>Contact</span> →</span>
+    </a>
   </section>
 
 </main>
-
-<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Ekran görüntüsü">
-  <button type="button" class="lb-x" id="lb-x" aria-label="Kapat">&times;</button>
-  <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Önceki">&#8249;</button>
-  <img id="lb-img" alt="">
-  <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Sonraki">&#8250;</button>
-  <span class="lb-c" id="lb-c"></span>
-</div>
 
 <footer>
   <div class="wrap">
@@ -325,99 +166,18 @@
         <span class="word" style="color:#eef1f5">berkaycelik<span>.net</span></span>
       </a>
       <div class="links">
-        <a href="kosullar.html"><span data-tr>Koşullar ve gizlilik</span><span data-en>Terms and privacy</span></a>
+        <a href="uygulamalar.html"><span data-tr>Uygulamalar</span><span data-en>Apps</span></a>
+        <a href="gunluk.html"><span data-tr>Günlük</span><span data-en>Log</span></a>
+        <a href="hakkimda.html"><span data-tr>Hakkımda</span><span data-en>About</span></a>
+        <a href="kosullar.html"><span data-tr>Kullanım ve gizlilik</span><span data-en>Use and privacy</span></a>
+        <a href="iletisim.html"><span data-tr>İletişim</span><span data-en>Contact</span></a>
         <a href="https://github.com/berquai">GitHub</a>
-        <a href="mailto:info@berkaycelik.net">info@berkaycelik.net</a>
       </div>
     </div>
-    <div class="copy">© 2026 Berkay Çelik</div>
+    <div class="copy">© 2026 Berkay Çelik · <a href="mailto:info@berkaycelik.net">info@berkaycelik.net</a></div>
   </div>
 </footer>
 
-<script>
-
-  function L(tr,en){ return document.body.classList.contains('en') ? en : tr; }
-  function copyMail(){
-    var a='info@berkaycelik.net', b=document.getElementById('copybtn');
-    function done(){ b.innerHTML=L('Kopyalandı','Copied'); setTimeout(function(){ b.innerHTML='<span data-tr>Kopyala</span><span data-en>Copy</span>'; },2000); }
-    if(navigator.clipboard){ navigator.clipboard.writeText(a).then(done,function(){}); }
-  }
-  (function(){
-    var f=document.getElementById('cform'), st=document.getElementById('fstatus'), btn=document.getElementById('sendbtn');
-    f.addEventListener('submit', function(e){
-      e.preventDefault();
-      if(!f.checkValidity()){ st.className='fstatus err'; st.textContent=L('Lütfen bütün alanları eksiksiz doldurunuz.','Please fill in all fields.'); return; }
-      if(f.access_key.value.indexOf('BURAYA')===0){ st.className='fstatus err'; st.textContent=L('Form henüz etkinleştirilmedi.','The form is not active yet.'); return; }
-      btn.disabled=true; st.className='fstatus'; st.textContent=L('Gönderiliyor…','Sending…');
-      var d=new FormData(f); d.set('subject','berkaycelik.net: '+f.konu.value);
-      fetch('https://api.web3forms.com/submit',{method:'POST',body:d,headers:{'Accept':'application/json'}})
-        .then(function(r){ return r.json(); })
-        .then(function(j){
-          if(j.success){ f.reset(); st.className='fstatus ok'; st.textContent=L('Mesajınız iletildi. Teşekkür ederim.','Your message has been sent. Thank you.'); }
-          else { throw 0; }
-        })
-        .catch(function(){ st.className='fstatus err'; st.textContent=L('Mesaj gönderilemedi. Lütfen daha sonra yeniden deneyiniz ya da e-posta ile yazınız.','The message could not be sent. Please try again later or write by e-mail.'); })
-        .then(function(){ btn.disabled=false; });
-    });
-  })();
-  // Sürüm ve tarih bilgisi GitHub'dan çekilir; ulaşılamazsa sayfadaki hazır değerler kalır.
-  (function(){
-    var TR=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık'];
-    var EN=['January','February','March','April','May','June','July','August','September','October','November','December'];
-    function esc(t){ return String(t).replace(/[&<>"]/g,function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
-    function day(iso){
-      var d=new Date(iso); if(isNaN(d)) return null;
-      var n=d.getDate(), m=d.getMonth(), y=d.getFullYear();
-      return '<span data-tr>'+n+' '+TR[m]+' '+y+'</span><span data-en>'+n+' '+EN[m]+' '+y+'</span>';
-    }
-    if(!window.fetch) return;
-    [].forEach.call(document.querySelectorAll('.ver[data-repo]'), function(el){
-      var rel=el.getAttribute('data-kind')==='release';
-      var url='https://api.github.com/repos/berquai/'+el.getAttribute('data-repo')+(rel?'/releases/latest':'');
-      fetch(url,{headers:{'Accept':'application/vnd.github+json'}})
-        .then(function(r){ if(!r.ok) throw 0; return r.json(); })
-        .then(function(j){
-          var d=day(rel ? j.published_at : j.pushed_at); if(!d) return;
-          el.querySelector('.d').innerHTML=d;
-          if(rel){
-            var v=String(j.tag_name||'').replace(/^v/i,'');
-            if(/^[0-9][0-9A-Za-z.\-]*$/.test(v)) el.querySelector('.v').innerHTML='<span data-tr>Sürüm</span><span data-en>Version</span> '+esc(v);
-          }
-        })
-        .catch(function(){});
-    });
-  })();
-  // Ekran görüntüsü galerisi
-  (function(){
-    var lb=document.getElementById('lb'), img=document.getElementById('lb-img'), c=document.getElementById('lb-c'),
-        prev=document.getElementById('lb-prev'), next=document.getElementById('lb-next'), list=[], i=0, back=null;
-    function show(){ img.src=list[i]; img.alt=back ? back.querySelector('img').alt : ''; c.textContent=list.length>1 ? (i+1)+' / '+list.length : '';
-      prev.hidden=next.hidden=list.length<2; }
-    function open(btn){ back=btn; list=btn.getAttribute('data-shots').split('|'); i=0; show(); lb.hidden=false; document.body.style.overflow='hidden'; document.getElementById('lb-x').focus(); }
-    function close(){ lb.hidden=true; img.removeAttribute('src'); document.body.style.overflow=''; if(back) back.focus(); }
-    function step(d){ i=(i+d+list.length)%list.length; show(); }
-    [].forEach.call(document.querySelectorAll('.shot'), function(b){ b.addEventListener('click', function(){ open(b); }); });
-    document.getElementById('lb-x').addEventListener('click', close);
-    prev.addEventListener('click', function(e){ e.stopPropagation(); step(-1); });
-    next.addEventListener('click', function(e){ e.stopPropagation(); step(1); });
-    lb.addEventListener('click', function(e){ if(e.target===lb) close(); });
-    document.addEventListener('keydown', function(e){
-      if(lb.hidden) return;
-      if(e.key==='Escape') close(); else if(e.key==='ArrowLeft') step(-1); else if(e.key==='ArrowRight') step(1);
-    });
-  })();
-  function setLang(l){
-    document.body.classList.toggle('en', l==='en');
-    document.documentElement.lang = l;
-    document.getElementById('btn-tr').classList.toggle('on', l==='tr');
-    document.getElementById('btn-en').classList.toggle('on', l==='en');
-    try{ localStorage.setItem('lang', l); }catch(e){}
-  }
-  try{
-    var saved = localStorage.getItem('lang');
-    if(saved){ setLang(saved); }
-    else if((navigator.language||'').slice(0,2)!=='tr'){ setLang('en'); }
-  }catch(e){}
-</script>
+<script src="assets/site.js?v=2026120402"></script>
 </body>
 </html>
