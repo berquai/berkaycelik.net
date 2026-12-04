@@ -95,6 +95,29 @@ section{padding:56px 0 8px}
 .sublinks a:hover{text-decoration:underline}
 .featured .sublinks{flex-direction:column;align-items:center;gap:8px;margin-top:6px}
 
+/* ekran görüntüsü önizlemesi */
+.shot{display:block;position:relative;width:100%;margin-top:18px;padding:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--navy);cursor:zoom-in}
+.shot img{display:block;width:100%;height:190px;object-fit:cover;object-position:top center;transition:transform .25s}
+.shot:hover img{transform:scale(1.03)}
+.shot:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+.shot-n{position:absolute;right:10px;bottom:10px;font:600 12px Inter,sans-serif;color:#fff;background:rgba(20,34,53,.82);padding:4px 10px;border-radius:999px}
+.featured .shot{max-width:560px;margin-bottom:4px}
+.featured .shot img{height:220px}
+
+/* büyük görüntüleyici */
+.lb{position:fixed;inset:0;z-index:50;background:rgba(8,14,22,.92);display:flex;align-items:center;justify-content:center;padding:56px 64px}
+.lb[hidden]{display:none}
+.lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lb button{border:0;cursor:pointer;color:#fff;background:rgba(255,255,255,.1);border-radius:999px;display:grid;place-items:center}
+.lb button:hover{background:rgba(255,255,255,.2)}
+.lb button[hidden]{display:none}
+.lb-x{position:absolute;top:12px;right:14px;width:40px;height:40px;font-size:28px;line-height:1}
+.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;font-size:32px;line-height:1}
+.lb-prev{left:12px}
+.lb-next{right:12px}
+.lb-c{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:#c6cfdb;font-size:13px}
+@media (max-width:600px){ .lb{padding:56px 10px} .lb-nav{top:auto;bottom:6px;transform:none} .shot img,.featured .shot img{height:170px} }
+
 /* ---------- bilmeniz gerekenler ---------- */
 .terms{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .term{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:14px;padding:22px 24px}
