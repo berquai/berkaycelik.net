@@ -87,6 +87,14 @@ section{padding:56px 0 8px}
 .app li::before{content:"";position:absolute;left:5px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:2px;background:var(--amber);transform:rotate(45deg)}
 .app .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
 
+/* sürüm satırı ve küçük bağlantılar */
+.ver{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:14px;font-size:13.5px;color:var(--muted)}
+.ver .v{font-weight:600;color:var(--ink)}
+.sublinks{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-top:14px;font-size:13px}
+.sublinks a{color:var(--green);font-weight:600}
+.sublinks a:hover{text-decoration:underline}
+.featured .sublinks{flex-direction:column;align-items:center;gap:8px;margin-top:6px}
+
 /* ---------- bilmeniz gerekenler ---------- */
 .terms{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .term{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:14px;padding:22px 24px}
