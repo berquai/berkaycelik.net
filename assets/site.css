@@ -178,10 +178,14 @@ section{padding:76px 0 8px}
 .about-main p+p{margin-top:12px}
 .about-main .about-hi{font-family:Fraunces,serif;font-weight:600;font-size:21px;color:var(--navy)}
 .about-cta a{color:var(--green);font-weight:600;border-bottom:1px solid currentColor}
-.about-qa{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.qa{background:var(--amber-soft);border-radius:14px;padding:20px 22px}
-.qa h3{font-size:15.5px;color:#5a3e0b;margin-bottom:4px}
-.qa p{font-size:14.5px;color:#5a3e0b}
+.about-social{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.soc{display:flex;align-items:center;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--navy);transition:border-color .15s}
+.soc:hover{border-color:var(--amber)}
+.soc svg{width:26px;height:26px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.soc span{display:flex;flex-direction:column;line-height:1.3}
+.soc b{font-size:15px}
+.soc i{font-style:normal;font-size:14px;color:#5b6572}
+
 
 /* ---------- bilmeniz gerekenler ---------- */
 .terms{display:grid;grid-template-columns:1fr 1fr;gap:22px}
@@ -250,7 +254,7 @@ footer{margin-top:70px;background:var(--navy);color:#c6cfdb;font-size:14px}
   .featured .btns{justify-self:stretch}
   .featured .btns{width:100%}
   .pillars{grid-template-columns:1fr 1fr}
-  .apps,.terms,.contact,.about-qa{grid-template-columns:1fr}
+  .apps,.terms,.contact,.about-social{grid-template-columns:1fr}
   .about-main{padding:24px 22px}
   section{padding:56px 0 8px}
   .app .desc{min-height:0}
