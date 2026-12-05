@@ -176,7 +176,7 @@ section{padding:76px 0 8px}
 .about-main{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:30px 32px}
 .about-main p{color:#3d4756;font-size:15.5px}
 .about-main p+p{margin-top:12px}
-.about-main .about-hi{font-family:Fraunces,serif;font-weight:600;font-size:21px;color:var(--navy)}
+.about-main .about-sign{font-family:Fraunces,serif;font-weight:600;font-size:19px;color:var(--navy);text-align:right;margin-top:20px}
 .about-cta a{color:var(--green);font-weight:600;border-bottom:1px solid currentColor}
 .about-social{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .soc{display:flex;align-items:center;gap:14px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:16px 20px;color:var(--navy);transition:border-color .15s}
