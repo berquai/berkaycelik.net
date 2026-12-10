@@ -2,28 +2,20 @@
 
 function L(tr,en){ return document.body.classList.contains('en') ? en : tr; }
 
+// Türkçe sayfalar kökte, İngilizceleri /en/ altında (tools/build_en.py üretir).
+var PAGE_LANG = /^\/en(\/|$)/.test(location.pathname) ? 'en' : 'tr';
+
+// Aynı sayfanın istenen dildeki adresi (?lang dışındaki parametreler ve #bölüm korunur)
+function langUrl(l){
+  var p = location.pathname.replace(/^\/en(?=\/|$)/, '') || '/';
+  var q = new URLSearchParams(location.search); q.delete('lang');
+  var s = q.toString();
+  return (l==='en' ? '/en'+p : p) + (s ? '?'+s : '') + location.hash;
+}
+
 function setLang(l){
-  document.body.classList.toggle('en', l==='en');
-  document.documentElement.lang = l;
-  var t=document.getElementById('btn-tr'), e=document.getElementById('btn-en');
-  if(t) t.classList.toggle('on', l==='tr');
-  if(e) e.classList.toggle('on', l==='en');
   try{ localStorage.setItem('lang', l); }catch(err){}
-  // Başlık, açıklama ve kanonik adres seçili dile göre
-  var t0=document.querySelector('title'), d0=document.querySelector('meta[name="description"]'), c0=document.querySelector('link[rel="canonical"]');
-  [[t0,'textContent'],[d0,'content']].forEach(function(p){
-    var el=p[0]; if(!el || !el.getAttribute('data-en')) return;
-    if(!el.hasAttribute('data-tr')) el.setAttribute('data-tr', p[1]==='content' ? el.content : el.textContent);
-    var v=el.getAttribute(l==='en'?'data-en':'data-tr');
-    if(p[1]==='content') el.content=v; else document.title=v;
-  });
-  if(c0){ c0.href=c0.href.split('?')[0]+(l==='en'?'?lang=en':''); }
-  // Adres çubuğu paylaşılabilir kalsın
-  try{
-    var u=new URL(location.href);
-    if(l==='en') u.searchParams.set('lang','en'); else u.searchParams.delete('lang');
-    if(u.href!==location.href) history.replaceState(null,'',u.href);
-  }catch(err){}
+  if(l!==PAGE_LANG) location.href = langUrl(l);
 }
 
 function copyMail(){
@@ -158,11 +150,16 @@ function copyMail(){
   });
 })();
 
-// Dil tercihi
+// Dil tercihi: eski ?lang= bağlantıları ve kayıtlı tercih ilgili sayfaya götürür.
+// İlk ziyarette tarayıcı dili Türkçe değilse İngilizce sayfaya geçilir (arama motoru botları hariç).
 try{
   var q = new URLSearchParams(location.search).get('lang');
   var saved = localStorage.getItem('lang');
-  if(q==='en' || q==='tr'){ setLang(q); }
-  else if(saved){ setLang(saved); }
-  else if((navigator.language||'').slice(0,2)!=='tr'){ setLang('en'); }
+  var bot = /bot|crawl|spider|slurp|lighthouse|headless/i.test(navigator.userAgent);
+  if(q==='en' || q==='tr'){
+    try{ localStorage.setItem('lang', q); }catch(err){}
+    if(q!==PAGE_LANG) location.replace(langUrl(q)); else history.replaceState(null,'',langUrl(q));
+  }
+  else if(saved==='en' || saved==='tr'){ if(saved!==PAGE_LANG) location.replace(langUrl(saved)); }
+  else if(!bot && PAGE_LANG==='tr' && (navigator.language||'').slice(0,2)!=='tr'){ location.replace(langUrl('en')); }
 }catch(e){}
